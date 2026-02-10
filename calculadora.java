@@ -1,6 +1,9 @@
 public class calculadora {
     public static void main(String[] args) {
-       Calculadora c = new Calculadora();
-        int suma = c.sumar(5, 3);
+        int x = 5;
+        int y = 10;
+        int suma = x+y;
+
+        System.out.println(suma);
 }
 }
